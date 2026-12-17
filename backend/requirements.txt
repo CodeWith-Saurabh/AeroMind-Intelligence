@@ -1,0 +1,38 @@
+﻿# API framework
+fastapi
+uvicorn[standard]
+
+# Data validation and settings
+pydantic>=2,<3
+pydantic-settings
+
+# Database
+sqlalchemy>=2,<3
+psycopg[binary]
+alembic
+pgvector
+
+# Environment and utilities
+python-dotenv
+httpx
+python-multipart
+
+# AI orchestration
+langchain
+langgraph
+langchain-openai
+
+# Machine learning and data processing
+numpy
+pandas
+scikit-learn
+xgboost
+
+# Background jobs and caching
+redis
+celery
+
+# Testing and development
+pytest
+pytest-asyncio
+ruff
