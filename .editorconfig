@@ -1,0 +1,91 @@
+﻿# AeroMind Intelligence
+
+AI-powered airline management and decision intelligence platform.
+
+## Product Vision
+
+AeroMind Intelligence helps airlines make better operational, commercial, financial, and strategic decisions through centralized data, predictive analytics, and controlled AI agents.
+
+## Core Capabilities
+
+- Executive intelligence dashboard
+- Flight operations intelligence
+- Route and network intelligence
+- Revenue and pricing intelligence
+- Passenger and booking analytics
+- Fleet management intelligence
+- Maintenance intelligence
+- Ground operations intelligence
+- Financial intelligence
+- AI command center
+- Enterprise administration
+
+## Technology Stack
+
+### Backend
+- Python 3.12
+- FastAPI
+- Pydantic v2
+- SQLAlchemy 2
+- Alembic
+- PostgreSQL
+- pgvector
+- Redis
+- Celery
+
+### AI and Machine Learning
+- LangChain
+- LangGraph
+- Azure OpenAI
+- scikit-learn
+- XGBoost
+
+### Frontend
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Recharts
+
+### Engineering
+- Git
+- Pytest
+- Docker
+- Azure
+
+## Architecture
+
+AeroMind starts as a modular monolith with clearly separated business domains. Individual modules can be extracted into services later if justified by scale or operational requirements.
+
+## Repository Structure
+
+```text
+AeroMind-Intelligence/
+├── backend/
+├── frontend/
+├── database/
+├── docs/
+├── scripts/
+├── infrastructure/
+├── .gitignore
+└── README.md''''
+## 5. Create a basic `.editorconfig`
+
+This helps maintain consistent formatting across Python, TypeScript, JSON, YAML, and Markdown files.
+
+```powershell
+@'
+root = true
+
+[*]
+charset = utf-8
+end_of_line = crlf
+insert_final_newline = true
+indent_style = space
+indent_size = 4
+
+[*.{js,jsx,ts,tsx,json,yml,yaml}]
+indent_size = 2
+
+[*.md]
+trim_trailing_whitespace = false

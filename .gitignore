@@ -1,0 +1,54 @@
+﻿# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+ENV/
+
+# FastAPI / application logs
+*.log
+logs/
+
+# Frontend / Node
+node_modules/
+dist/
+build/
+.vite/
+.npm/
+
+# IDE
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Database backups and local data
+*.dump
+*.backup
+*.bak
+
+# ML models and generated data
+models/
+artifacts/
+data/raw/
+data/processed/
+
+# Test and coverage reports
+coverage/
