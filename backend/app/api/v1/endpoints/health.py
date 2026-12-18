@@ -6,9 +6,9 @@ from fastapi import APIRouter, HTTPException
 from app.core.config import get_settings
 from app.db.session import get_engine
 
-router = APIRouter(tags=["Health"])
+router = APIRouter(prefix="/health", tags=["Health"])
 
-@router.get("/health", summary="Application health check")
+@router.get("", summary="Application health check")
 async def health_check() -> dict:
     settings = get_settings()
 
@@ -20,7 +20,7 @@ async def health_check() -> dict:
         "timestamp": datetime.now(timezone.utc).isoformat(),
     }
 
-@router.get("/health/live", summary="Liveness check")
+@router.get("/live", summary="Liveness check")
 async def liveness_check() -> dict:
     return {
         "status": "alive"

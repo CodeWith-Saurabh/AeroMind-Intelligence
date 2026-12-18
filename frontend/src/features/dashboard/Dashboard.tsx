@@ -9,6 +9,8 @@ import {
     BrainCircuit,
 } from "lucide-react";
 
+import SystemStatus from "../../components/common/SystemStatus";
+
 const metrics = [
     {
         title: "Total Flights",
@@ -57,6 +59,8 @@ export default function Dashboard() {
                     Demo environment
                 </div>
             </div>
+
+            <SystemStatus />
 
             <section className="metrics-grid">
                 {metrics.map((metric) => {
