@@ -29,3 +29,8 @@ def configure_logging(log_level: str = "INFO") -> None:
     }
 
     logging.config.dictConfig(logging_config)
+
+    logging.getLogger(__name__).info(
+        "Logging initialized at %s level",
+        log_level.upper(),
+    )
